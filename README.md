@@ -3,6 +3,180 @@
 
 It appears that the [List of All Adversarial Example Papers](https://nicholas.carlini.com/writing/2019/all-adversarial-example-papers.html) has been experiencing crashes over the past few days. In the absence of this valuable resource, staying up-to-date with the latest research papers in this field has become challenging. Consequently, I created a repository aimed at aggregating and maintaining the most current papers in this domain. While this repository may not encompass every paper, I did try. If you find any papers we have missed, just drop me an [email](mailto:xswanghuster@gmail.com). We have included the [data](./nicholas.md) from [List of All Adversarial Example Papers](https://nicholas.carlini.com/writing/2019/all-adversarial-example-papers.html) till 2023-09-01. We also provide a list of papers about transfer-based attacks [here](https://xiaosenwang.com/transfer_based_attack_papers.html).
 
+# 2026-11-27
++ [Learning to Bound Spill-over Effect under Structural Uncertainty](https://arxiv.org/abs/2611.36749)
+
+	Yaochen Zhu, Yinhan He, Xingbo Fu, Liang Wu, Qi Guo, Liangjie Hong, Jundong Li
+
++ [WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors](https://arxiv.org/abs/2611.36881)
+
+	Cong Feng, Jiakai Wang, Haozheng Wang, Pu Feng, Xuesong Bai, Hui He, Xianglong Liu
+
++ [Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills](https://arxiv.org/abs/2611.36904)
+
+	Haoran Wu, Guan Wang, Xikang Yang, Wenjie Xiao, Fan Yang, Yong Peng
+
++ [Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory](https://arxiv.org/abs/2611.37159)
+
+	Muhammed Ustaomeroglu, Guannan Qu
+
++ [Fixed or just hidden? How AI safety penalties can select for concealed misbehavior](https://arxiv.org/abs/2611.37511)
+
+	Michael E. Hochberg
+
++ [Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction](https://arxiv.org/abs/2611.36832)
+
+	Aniket Ghosh, Mohamed Amine Merzouk, Adam Oberman
+
++ [DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection](https://arxiv.org/abs/2611.37071)
+
+	Jiahe Chen, Mengdi Li, Junjie Huang, Lansheng Han, Xinfeng Li
+
++ [BhashaGuard: Robust Transformer Models for Hindi Language under Stealthy Poisoning Attacks](https://arxiv.org/abs/2611.37357)
+
+	Koushik Layek, Yogender Kumar, Ramesh Naidu Laveti, Hari Babu Pasupuleti
+
++ [Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability](https://arxiv.org/abs/2611.37472)
+
+	Harry Cavanagh, Edward Hirst, Guto Leoni Santos, Tomás S. R. Silva
+
++ [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676)
+
+	Hanjun Yoo, Kelvin Li, Kian Hosseinkhani, Kaito Suzuki, Youngwoon Lee, Ke Li, Trevor Darrell, Roei Herzig
+
++ [Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](https://arxiv.org/abs/2611.37917)
+
+	Samuel Simko, Punya Syon Pandey, Zhijing Jin, Bernhard Schölkopf
+
++ [Linearized Face Representations for Open-Set Identity Unlearning](https://arxiv.org/abs/2611.37152)
+
+	Rouqaiah Al-Refai, Prashant Chandra, Aditya Naresh Patel, Philipp Terhörst
+
++ [Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception](https://arxiv.org/abs/2611.37251)
+
+	Bing Li, Sean Du, Xuhong Ren, Luqi Gong, Wee Peng Tay, Qing Guo
+
++ [Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation](https://arxiv.org/abs/2611.37582)
+
+	Zeyu Chen, Enkeleda Thaqi, Zhuojiang Cai, Enkelejda Kasneci
+
++ [Confidently Wrong: How False Certainty Shields Against Model Inversion, and a Cheaper Alternative](https://arxiv.org/abs/2611.36871)
+
+	Yuxin Zhang, Xiong Peng, Wenjie Zhu, Long Lan, Bo Han
+
++ [Fake-X-RayVerse: Detecting Subtle Anomalies and Fine-Grained Deepfakes in Medical Radiographs](https://arxiv.org/abs/2611.37000)
+
+	Devansh Arora, Nitin Kumar, Anubhav Kataria, Nishant Rana, Deepander Singh Rathore, Sukrit Gupta, Abhinav Dhall
+
++ [A Tailored V&V Framework for Robust, Certified AI in Autonomous Asteroid Landing](https://arxiv.org/abs/2611.37271)
+
+	Riccardo Gallon, Edoardo Caroselli, Fabian Schiemenz, Alessandra Menicucci
+
++ [Evolutionary Adversarial Dataset Generation Uncovers Issues in XGBoost](https://arxiv.org/abs/2611.37240)
+
+	Omar Lopez-Rincon, Anna V. Kononova, Alberto Tonda
+
++ [Universality of certifiably 1-Lipschitz ReLU networks](https://arxiv.org/abs/2611.37762)
+
+	Alexis Goujon
+
++ [Learning Privately from Graphs: Privacy Amplification via Structured Subsampling](https://arxiv.org/abs/2611.37840)
+
+	Amit Saha, Kevin Jacob, Pan Li, Jan Schuchardt
+
++ [Privacy Amplification by Shuffling via Random Allocation among Clones](https://arxiv.org/abs/2611.37850)
+
+	Vitaly Feldman, Moshe Shenfeld
+
++ [Defending FCG-Based Malware Detectors Against Metamorphic Android Variants via LLM-Powered Code Refactoring](https://arxiv.org/abs/2611.36820)
+
+	Ngoc N. Tran, Noah Dahle, Bo Ni, Anwar Said, Waseem Abbas, Xenofon D. Koutsoukos, Tyler Derr
+
++ [Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech](https://arxiv.org/abs/2611.37073)
+
+	Kamil Malinka, Anton Firc, Milan Šalko, Martin Perešíni, Vojtěch Staněk
+
+# 2026-11-26
++ [TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair](https://arxiv.org/abs/2611.35485)
+
+	Renjith Prasad Kaippilly Mana, Anushka Prashant Pawar, Chathurangi Shyalika, Ritvik Garimella, Amit Sheth
+
++ [Can an LLM Find a Backdoor by Reading a Model's Weights? Reviewing Finetuned Updates from a One-Page Summary of the Weight Change](https://arxiv.org/abs/2611.35561)
+
+	Fatih Bulut
+
++ [Abstention is not Refusal, But It Affects Safety of Large Language Models](https://arxiv.org/abs/2611.35741)
+
+	Changhoon Lim, Seunghan Kim, Minyeong Choe, Haehyun Cho, Hyunil Kim
+
++ [The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks](https://arxiv.org/abs/2611.36079)
+
+	Chibueze Peace Obioma, Youcheng Sun, Edoardo Manino, Mustafa A. Mustafa
+
++ [Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations](https://arxiv.org/abs/2611.36126)
+
+	Daniya Niazi, Alaa Anani, Bernt Schiele, Jonas Fischer
+
++ [Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models](https://arxiv.org/abs/2611.36390)
+
+	Kartik Sharma, Rakshit S. Trivedi
+
++ [Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models](https://arxiv.org/abs/2611.35392)
+
+	Jiaming He, Shizhe Zhang, Jingsong Liang, Yi Yu, Chen Lv, Wanhua Li, Xudong Jiang
+
++ [RotGuard: Identity Protection in Personalized Diffusion Models via Rotation-Guided Geometry Disruption](https://arxiv.org/abs/2611.35689)
+
+	Lizhi Xiong, Yang Li, Jun Li, Ziqiang Li, Zhangjie Fu
+
++ [HARU: Selective Image Protection Against Text-Guided Image-to-Video Generation](https://arxiv.org/abs/2611.35731)
+
+	Haruki Yajima, Ching-Chun Chang, Futa Waseda, Isao Echizen
+
++ [TraceDiffusion: Traceable Image Generation for Auditable Private Data Sharing](https://arxiv.org/abs/2611.35844)
+
+	Mischa Dombrowski, Felix Nützel, Jiayi Wang, Bernhard Kainz
+
++ [CHORD: Learned Chunk-Conditioned Watermarking for Autoregressive Image Generation](https://arxiv.org/abs/2611.36032)
+
+	Zheyu Fu, Leyi Pan, Ruchang Yao, Lijie Wen
+
++ [Latent Prior GANs: Adversarial Learning for Targeted Generation-Time Decoder Finetuning](https://arxiv.org/abs/2611.35787)
+
+	Wenjie Shu (1), Xianghong Fang (1), Dehan Kong (1), Tim G. J. Rudner (1 and 2) ((1) University of Toronto, (2) Vijil)
+
++ [Pessimistic-Behavior / Greedy-Target Q-Learning against Adversarial State Perturbations](https://arxiv.org/abs/2611.35520)
+
+	Adithya Venkatesh, Xiaolin Sun, Zizhan Zheng
+
++ [Attribution-Based Compensation Is Incentive-Incompatible for LLMs](https://arxiv.org/abs/2611.35652)
+
+	Matthew Keating, Rasmus Torp, Shailen Smith, Michael A. Casey, Adam Breuer
+
++ [Auditing Adversarial Robustness with Training-time Canaries](https://arxiv.org/abs/2611.36364)
+
+	Yoojin Jung, Sebastian Szyller
+
++ [Minimax Optimal Regret Bound for Adversarial MDPs with Unknown Transitions](https://arxiv.org/abs/2611.36511)
+
+	Mingyi Li, Taira Tsuchiya
+
++ [Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications](https://arxiv.org/abs/2611.35410)
+
+	Aniket Tapre
+
++ [Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies](https://arxiv.org/abs/2611.35515)
+
+	Rasmus Torp, Manzi Fabrice Niyigaba, Adam Breuer
+
++ [Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security](https://arxiv.org/abs/2611.36622)
+
+	Mirza Akhi
+
++ [Stress Testing Social Media Authentication Ceremonies of End-to-End Encrypted Messaging with Ephemeral Fake Accounts](https://arxiv.org/abs/2611.36380)
+
+	Mashari Alatawi, Md Shahidur Rahaman, Nitesh Saxena
+
 # 2026-11-25
 + [PeerReveal: Learning to Generalize in AI Peer Review Detection](https://arxiv.org/abs/2611.33555)
 
@@ -111,6 +285,34 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Physics-Informed Learning for Multiplayer Differential Games](https://arxiv.org/abs/2611.33644)
 
 	Takuma Adams, Andrew C. Cullen, Tansu Alpcan
+
++ [Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems](https://arxiv.org/abs/2611.35150)
+
+	Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo, Gang Tan
+
++ [Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees](https://arxiv.org/abs/2611.35088)
+
+	Kevin Zhang, Dae Yon Hwang, Gabriel Loaiza-Ganem
+
++ [Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking](https://arxiv.org/abs/2611.35163)
+
+	Ivan Sabolić, Advik Raj Basani, Jasmijn Remmers, Rich Barton-Cooper, Yarin Gal, Eric Winsor, Xander Davies
+
++ [Benign Reinforcement Learning Can Amplify Latent Backdoors](https://arxiv.org/abs/2611.35190)
+
+	Chen Lai, Nicholas Carlini, Javier Rando, Yiming Zhang
+
++ [Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability](https://arxiv.org/abs/2611.35153)
+
+	Stephen Meisenbacher, Evan Christopher, Jana Diesner, Florian Matthes
+
++ [Beyond Clean Data: Robust Test-Time Adaptation on Noisy Time-Series Streams](https://arxiv.org/abs/2611.35072)
+
+	Kaixin Wang, Jinping Wang, Zhiqiang Gao
+
++ [ReSAT: Training LLMs Resistant against Refusal Ablation Attacks](https://arxiv.org/abs/2611.35313)
+
+	Yikun Zong, Yarin Gal, Lin Li
 
 # 2026-11-24
 + [TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents](https://arxiv.org/abs/2611.31756)
@@ -272,6 +474,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Adversarial Bandit Convex Optimization with $d^{3/2}\sqrt{n}$ Regret](https://arxiv.org/abs/2611.33531)
 
 	Alireza Bakhtiari, Kevin Jamieson, Tor Lattimore, Lillian Ratliff
+
++ [A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack](https://arxiv.org/abs/2611.35031)
+
+	Yousef Bayoumi, Roozbeh Razavi-Far, Ehsan Hallaji
 
 # 2026-11-23
 + [Interrogation Protocols for AI Control](https://arxiv.org/abs/2611.30583)
@@ -4953,6 +5159,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 
 	Jie Li, Youming Tao, Bowei He, Meng Ding
 
++ [Trajectory Prediction Method for person under WSN with Hierarchical Envelope Adversarial Domain Adaptation](https://arxiv.org/abs/2610.21132)
+
+	Wenqian Jiang, Qifeng Sun, Xiaosong Gao, Xin Zou, Xingrui Ni, Yuan Hu, Yongming Li
+
 # 2026-10-14
 + [RedDarwin: Evolving Jailbreak Skills against Frontier LLMs](https://arxiv.org/abs/2610.23726)
 
@@ -5045,6 +5255,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Analyzing and Mitigating Poisoning Attacks on Flow-Based Intrusion Detection](https://arxiv.org/abs/2610.19766)
 
 	Florian Spelter, Johannes F. Loevenich, Tobias Hürten, Erik Adler, Maxime Schwarzer, Laurin Holz, Roberto Rigolin F. Lopes
+
++ [Beyond Static Cues: Unified Dynamic Detection of MLLM Backdoors via Dual-Flow Trajectory Analysis](https://arxiv.org/abs/2610.20319)
+
+	Yinzhen Huang, Jiahe Xie, Yitong Sun, Ruochen Zhang, Xingxing Wei
 
 # 2026-10-13
 + [Rethinking Quality in Large Language Model Routing: Security-Conditioned Model-and-Budget Selection](https://arxiv.org/abs/2610.18566)
@@ -5431,6 +5645,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Scenes as an Attack Surface: Uncovering Scene-Grounded Safety Failures in MLLMs](https://arxiv.org/abs/2610.14094)
 
 	Tongxi Wu, Yuyang Cheng, Jiacheng Xian, Hu Huang, Zhihao Wu, Menglin Yang, Jian Zhang, Yang Gao
+
++ [Pristine Models](https://arxiv.org/abs/2610.14091)
+
+	Anirudh Sundara Rajan, Krishna Kumar Singh, Richard Zhang, Yong Jae Lee
 
 # 2026-10-07
 + [Adversarial Images Hijack Web Agents from Visual Grounding to Browser Execution](https://arxiv.org/abs/2610.09240)
@@ -8195,6 +8413,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 
 	Fanzhe Meng, Guoxin Chen, Jiale Zhao, Shuang Sun, Yuzhi Lin, Wayne Xin Zhao, Ruihua Song, Ji-Rong Wen, Kai Jia
 
++ [StepJack: Benchmarking Computer-Use Agent Safety Against Multi-Step Indirect Prompt Injection](https://arxiv.org/abs/2608.06477)
+
+	Zhuoxin Zhan, Akbar Rafiey, Avery Ma, Leila Pishdad, Layla El Asri
+
 # 2026-08-05
 + [Leak-Resistant Unlearning: A New Benchmark for Evaluating Multi-Hop Reasoning Consistency and Recovery Robustness](https://arxiv.org/abs/2608.04519)
 
@@ -8528,6 +8750,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Domain-Adaptive Deep Joint Source-Channel Coding for Image Classification](https://arxiv.org/abs/2607.28907)
 
 	Yishen Li, Xuechen Chen, Xiaoheng Deng, Hao Zhang
+
++ [Hypothesis-Evidence Interaction for Localizing Open-Ended Image Forgeries](https://arxiv.org/abs/2607.29156)
+
+	Xiaoxia Chen, Leyu Zhou, Jingyi Hou, Zhijie Liu
 
 # 2026-07-30
 + [Crossing the Margin Cliff: Toward Relearn-Robust LLM Unlearning via Margin Calibration](https://arxiv.org/abs/2607.27836)
@@ -27875,6 +28101,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 
 	Soroosh Tayebi Arasteh, Mina Farajiamiri, Mahshad Lotfinia, Behrus Hinrichs-Puladi, Jonas Bienzeisler, Mohamed Alhaskir, Mirabela Rusu, Christiane Kuhl, Sven Nebelung, Daniel Truhn
 
++ [What Hard Tokens Reveal: Exploiting Low-confidence Tokens for Membership Inference Attacks against Large Language Models](https://arxiv.org/abs/2601.20885)
+
+	Md Tasnim Jawad, Mingyan Xiao, Yanzhao Wu
+
 # 2026-01-26
 + [MalURLBench: A Benchmark Evaluating Agents' Vulnerabilities When Processing Web URLs](https://arxiv.org/abs/2601.18113)
 
@@ -27995,6 +28225,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Trust, Don't Trust, or Flip: Robust Preference-Based Reinforcement Learning with Multi-Expert Feedback](https://arxiv.org/abs/2601.18751)
 
 	 Seyed Amir Hosseini , Maryam Abdolali , Amirhosein Tavakkoli , Fardin Ayar , Ehsan Javanmardi , Manabu Tsukada , Mahdi Javanmardi
+
++ [Trust, Don't Trust, or Flip: Robust Preference-Based Reinforcement Learning with Multi-Expert Feedback](https://arxiv.org/abs/2601.18751)
+
+	Seyed Amir Hosseini, Maryam Abdolali, Amirhosein Tavakkoli, Fardin Ayar, Ehsan Javanmardi, Manabu Tsukada, Mahdi Javanmardi
 
 # 2026-01-25
 + [When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents](https://arxiv.org/abs/2601.17887)
@@ -32926,6 +33160,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [COGNITION: From Evaluation to Defense against Multimodal LLM CAPTCHA Solvers](https://arxiv.org/abs/2512.02318)
 
 	 Junyu Wang , Changjia Zhu , Yuanbo Zhou , Lingyao Li , Xu He , Mingkui Wei , Junjie Xiong
+
++ [Adaptive Decentralized Federated Learning for Robust Optimization](https://arxiv.org/abs/2512.02852)
+
+	Shuyuan Wu, Feifei Wang, Yuan Gao, Hansheng Wang
 
 # 2025-12-01
 + [DPAC: Distribution-Preserving Adversarial Control for Diffusion Sampling](https://arxiv.org/abs/2512.01153)
@@ -40972,6 +41210,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Delayed Momentum Aggregation: Communication-efficient Byzantine-robust Federated Learning with Partial Participation](https://arxiv.org/abs/2509.02970)
 
 	Kaoru Otsuka, Yuki Takezawa, Makoto Yamada
+
++ [Privacy-Preserving Personalization in Education: A Federated Recommender System for Student Performance Prediction](https://arxiv.org/abs/2509.10516)
+
+	Rodrigo Tertulino, Ricardo Almeida
 
 # 2025-09-02
 + [A-SEA3L-QA: A Fully Automated Self-Evolving, Adversarial Workflow for Arabic Long-Context Question-Answer Generation](https://arxiv.org/abs/2509.02864)
@@ -58760,6 +59002,10 @@ It appears that the [List of All Adversarial Example Papers](https://nicholas.ca
 + [Act in Collusion: Distributed Multi-Target Backdoor Attacks in Federated Learning](https://arxiv.org/abs/2411.03926)
 
 	 Tao Liu , Dapeng Man , Jiguang Lv , Chen Xu , Weiye Xi , Huanran Wang , Yuhang Zhang , Tianming Zhao , Wu Yang
+
++ [FedSECA: Sign Election and Coordinate-wise Aggregation of Gradients for Byzantine Tolerant Federated Learning](https://arxiv.org/abs/2411.03861)
+
+	Joseph Geo Benjamin, Mothilal Asokan, Mohammad Yaqub, Karthik Nandakumar
 
 # 2024-11-05
 + [Membership Inference Attacks against Large Vision-Language Models](https://arxiv.org/abs/2411.02902)
